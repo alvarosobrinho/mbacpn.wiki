@@ -1,0 +1,1 @@
+The reduced reference model is a version of the first system refinement, used to generate abstract tests. This relates to the reference model available in the fold named Reduced-Reference-Model. In this fold, as an example of abstract test generation, the MBT/CPN tool is applied.
