@@ -1,3 +1,3 @@
 Welcome to the MBA/CPN wiki!
 
-The Model-Based Approach (MBA) with Coloured Petri Nets (CPN) (MBA/CPN) comprises of hardware and software modularization, reference model definition, reference model instantiation, safety analyses, effectiveness analyses, and abstract test generation.
+The Model-Based Approach (MBA) with Coloured Petri Nets (CPN) (MBA/CPN) comprises the following modeling steps: hardware and software modularization (Assurance Case Exchange Standard (ACES)), reference model definition, reference model instantiation, and abstract test generation.
